@@ -1,0 +1,6 @@
+{
+  "name": "Example User",
+  "email": "example@cypress.io",
+  "body": "This is an example fixture for demonstration purposes",
+  "description": "Fixtures are a great way to mock data for responses to routes and test scenarios"
+}
